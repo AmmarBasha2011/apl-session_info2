@@ -1,0 +1,20 @@
+{
+  "name": "session_info2",
+  "package": "session-info2",
+  "version": "1.0.0",
+  "title": "مكتبة session_info2 — مكتبة session_info2 للغة APL للغة APL",
+  "description": "مكتبة session_info2 للغة APL. كلمات عربية للغة APL تلف حزمة session_info2.",
+  "entry": "session_info2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "session-info2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "session_info2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-session_info2"
+}
